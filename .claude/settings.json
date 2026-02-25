@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/gene/Projects/brain/scripts/hooks/brain-session-report.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}
